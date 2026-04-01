@@ -1,0 +1,1 @@
+# Fix: Add Business Button Not Working\n\nIssue: JS syntax error from escaped newlines in edit_file.\nStatus: Fixed by re-editing index.php JS handlers to proper formatting.\nAdd expects no id (ok), but verify DB table exists.\nButton/modal/form now functional.\n
